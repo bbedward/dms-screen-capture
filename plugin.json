@@ -1,0 +1,15 @@
+{
+  "id": "screenCapture",
+  "name": "Screen Capture",
+  "description": "Screenshot via Niri (area/screen/window)",
+  "version": "1.0.0",
+  "author": "crowforkotlin",
+  "icon": "photo_camera",
+  "type": "widget",
+  "component": "./ScreenCapture.qml",
+  "permissions": [
+    "process",
+    "settings_read",
+    "settings_write"
+  ]
+}
